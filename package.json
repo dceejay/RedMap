@@ -1,13 +1,14 @@
 {
     "name": "node-red-contrib-web-worldmap",
-    "version": "5.9.2",
+    "version": "5.9.4",
     "description": "A Node-RED node to provide a web page of a world map for plotting things on.",
     "dependencies": {
-        "@turf/bezier-spline": "7.4.0",
+        "@turf/bezier-spline": "7.5.1",
         "cgi": "0.3.1",
         "compression": "1.8.2",
         "express": "4.22.3",
-        "sockjs": "0.3.24"
+        "sockjs": "0.3.24",
+        "websocket-driver": "0.8.3"
     },
     "overrides": {
         "express": {
@@ -16,7 +17,8 @@
             }
         },
         "sockjs": {
-            "uuid": "11.1.1"
+            "uuid": "11.1.1",
+            "websocket-driver": "0.8.3"
         }
     },
     "bundledDependencies": [
